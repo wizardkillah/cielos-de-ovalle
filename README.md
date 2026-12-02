@@ -12,6 +12,20 @@ Mapa del cielo en tiempo real para quien visita un observatorio del Limarí (Reg
 - **Cosmos**: zoom continuo desde los planetas interiores hasta el Grupo Local.
 - **Para terreno**: luz roja, funciona sin señal, instalable como PWA.
 
+## En acción
+
+Modo cámara con brújula, grabado en Ovalle el 25 de noviembre a las 22:55: el mapa se superpone a la imagen real y sigue el movimiento del teléfono.
+
+| La Luna junto a Aldebarán y las Pléyades | Del Toro a Orión: Rigel, Betelgeuse y la Nebulosa de Orión |
+|---|---|
+| ![Modo cámara apuntando al noreste, con la Luna, Aldebarán y las Pléyades](docs/99%20Archivo/Adjuntos/demo-ar-luna-pleyades.gif) | ![Giro del teléfono hacia el este, con Orión y su nebulosa](docs/99%20Archivo/Adjuntos/demo-ar-orion.gif) |
+
+### Mapa, fichas y zoom
+
+| Cielo austral y polo sur | Ficha de Betelgeuse | Ficha de Urano | Zoom con etiquetas |
+|---|---|---|---|
+| ![Cielo austral con el polo sur celeste y las Nubes de Magallanes](docs/99%20Archivo/Adjuntos/demo-cielo-sur-polo.gif) | ![Ficha de Betelgeuse con brillo, color y horarios](docs/99%20Archivo/Adjuntos/demo-ficha-betelgeuse.gif) | ![Ficha de Urano con distancia, brillo y horarios](docs/99%20Archivo/Adjuntos/demo-ficha-urano.gif) | ![Zoom sobre Aldebarán y las Pléyades con etiquetas](docs/99%20Archivo/Adjuntos/demo-zoom-etiquetas.gif) |
+
 ## Cómo está hecho
 
 | Parte | Detalle |
